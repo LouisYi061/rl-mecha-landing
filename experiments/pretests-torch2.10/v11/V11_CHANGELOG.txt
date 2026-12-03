@@ -1,0 +1,19 @@
+V11: keep V10-A DQN and 800 episodes; remove unused bonus option; randomize only initial state via independent RNG. Paired fixed/diverse modes share same feasible held-out initial states and seeds. Retain original environment import; do not replace local environment.py. Per-run logs and checkpoints use timestamp.
+
+V11 | 800 episodes per run | V10-A DQN | torch=2.10.0+cpu | reconstructed environment
+Training starts: [(-2, 4, 0, 2), (-3, 2, 0, 2), (-3, 6, 0, 2), (-2, 2, 0, 2), (-2, 6, 0, 2), (-1, 2, 0, 2), (-1, 6, 0, 2), (0, 2, 0, 2), (0, 6, 0, 2), (1, 2, 0, 2), (1, 6, 0, 2), (2, 2, 0, 2), (2, 6, 0, 2), (3, 2, 0, 2), (3, 6, 0, 2)]
+Held-out initial states: [(-3, 3, 0, 2), (-3, 4, 0, 2), (-3, 5, 0, 2), (-2, 3, 0, 2), (-2, 5, 0, 2), (-1, 3, 0, 2), (-1, 4, 0, 2), (-1, 5, 0, 2), (0, 3, 0, 2), (0, 4, 0, 2), (0, 5, 0, 2), (1, 3, 0, 2), (1, 4, 0, 2), (1, 5, 0, 2), (2, 3, 0, 2), (2, 4, 0, 2), (2, 5, 0, 2), (3, 3, 0, 2), (3, 4, 0, 2), (3, 5, 0, 2)]
+Mode | Seed | Train wins/800 | Last100 wins | Original demo | Train-set wins | Test wins/20 | Updates | 100-episode block wins
+fixed | 42 | 445 | 96 | 软着陆 | 1 | 3 | 3689 | [6, 3, 28, 56, 83, 85, 88, 96]
+fixed | 1 | 280 | 71 | 软着陆 | 1 | 3 | 5341 | [5, 12, 9, 23, 9, 62, 89, 71]
+fixed | 7 | 307 | 90 | 软着陆 | 1 | 13 | 7326 | [3, 2, 6, 23, 26, 69, 88, 90]
+fixed | 21 | 116 | 54 | 软着陆 | 1 | 3 | 7493 | [1, 2, 2, 3, 10, 18, 26, 54]
+fixed | 100 | 263 | 84 | 软着陆 | 1 | 6 | 6381 | [3, 1, 2, 2, 35, 48, 88, 84]
+diverse | 42 | 228 | 58 | 软着陆 | 14 | 19 | 6724 | [6, 5, 7, 20, 45, 47, 40, 58]
+diverse | 1 | 255 | 79 | 软着陆 | 14 | 19 | 7574 | [14, 12, 24, 25, 18, 33, 50, 79]
+diverse | 7 | 390 | 92 | 软着陆 | 15 | 20 | 6177 | [7, 8, 11, 53, 56, 72, 91, 92]
+diverse | 21 | 203 | 46 | 落在平台外 | 8 | 9 | 7536 | [8, 5, 4, 8, 41, 50, 41, 46]
+diverse | 100 | 226 | 77 | 软着陆 | 14 | 18 | 8048 | [7, 3, 6, 7, 29, 46, 51, 77]
+fixed: test 28/100; training 1411/4000; last100 mean 79.00%; original success 5/5; mean updates 6046.0
+diverse: test 85/100; training 1302/4000; last100 mean 70.40%; original success 4/5; mean updates 7211.8
+First batch interrupted during diverse seed21 by execution time limit; seed21 and seed100 restarted independently from fresh weights. Only complete runs included above. All 40 checkpoint weights finite; all final held-out results rechecked against saved weights. No local Mac run; no wind or velocity changes. Training initial states disjoint from test initial states, not necessarily disjoint from all visited states. Same episode budget, different number of transitions.

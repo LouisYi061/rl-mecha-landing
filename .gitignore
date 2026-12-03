@@ -3,7 +3,8 @@ __pycache__/
 *.py[cod]
 .idea/
 .DS_Store
-output/
+# New training runs write here. Captured runs live under experiments/.
+/output/
 .env
 .env.*
 .pytest_cache/

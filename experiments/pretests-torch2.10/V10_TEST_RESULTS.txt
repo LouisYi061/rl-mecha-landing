@@ -1,0 +1,8 @@
+V10-A | 800 episodes | bonus=1 | bounded | torch=2.10.0+cpu
+Feasible test starts: 20/20
+Seed | training successes | last100 successes | fixed-start demo | new-start success
+42 | 445/800 | 96/100 | 软着陆 | 3/20
+1 | 280/800 | 71/100 | 软着陆 | 3/20
+7 | 307/800 | 90/100 | 软着陆 | 13/20
+21 | 116/800 | 54/100 | 软着陆 | 3/20
+100 | 263/800 | 84/100 | 软着陆 | 6/20

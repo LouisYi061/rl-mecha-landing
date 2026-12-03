@@ -1,0 +1,318 @@
+V11 | diverse | seed=21 | starts=[(-2, 4, 0, 2), (-3, 2, 0, 2), (-3, 6, 0, 2), (-2, 2, 0, 2), (-2, 6, 0, 2), (-1, 2, 0, 2), (-1, 6, 0, 2), (0, 2, 0, 2), (0, 6, 0, 2), (1, 2, 0, 2), (1, 6, 0, 2), (2, 2, 0, 2), (2, 6, 0, 2), (3, 2, 0, 2), (3, 6, 0, 2)]
+Episode: 1 Reward: -52 Result: 落在平台外 Loss: Warmup Epsilon: 0.995
+Episode: 2 Reward: -57 Result: 落在平台外 Loss: Warmup Epsilon: 0.990
+Episode: 3 Reward: -50 Result: 落在平台外 Loss: Warmup Epsilon: 0.985
+Episode: 4 Reward: -52 Result: 落在平台外 Loss: Warmup Epsilon: 0.980
+Episode: 5 Reward: -53 Result: 落在平台外 Loss: Warmup Epsilon: 0.975
+Episode: 6 Reward: -53 Result: 触地过快 Loss: Warmup Epsilon: 0.970
+Episode: 7 Reward: 99 Result: 软着陆 Loss: Warmup Epsilon: 0.966
+Episode: 8 Reward: -50 Result: 落在平台外 Loss: Warmup Epsilon: 0.961
+Episode: 9 Reward: -50 Result: 落在平台外 Loss: Warmup Epsilon: 0.956
+Episode: 10 Reward: -54 Result: 落在平台外 Loss: 0.2234 Epsilon: 0.951
+Episode: 11 Reward: 99 Result: 软着陆 Loss: 0.2391 Epsilon: 0.946
+Episode: 12 Reward: -52 Result: 触地过快 Loss: 0.2324 Epsilon: 0.942
+Episode: 13 Reward: -56 Result: 飞出边界 Loss: 0.2158 Epsilon: 0.937
+Episode: 14 Reward: -56 Result: 触地过快 Loss: 0.0974 Epsilon: 0.932
+Episode: 15 Reward: -52 Result: 落在平台外 Loss: 0.1417 Epsilon: 0.928
+Episode: 16 Reward: -56 Result: 飞出边界 Loss: 0.1611 Epsilon: 0.923
+Episode: 17 Reward: -50 Result: 触地过快 Loss: 0.1354 Epsilon: 0.918
+Episode: 18 Reward: -55 Result: 落在平台外 Loss: 0.134 Epsilon: 0.914
+Episode: 19 Reward: -51 Result: 落在平台外 Loss: 0.1826 Epsilon: 0.909
+Episode: 20 Reward: -53 Result: 落在平台外 Loss: 0.1657 Epsilon: 0.905
+Episode: 21 Reward: -51 Result: 触地过快 Loss: 0.1308 Epsilon: 0.900
+Episode: 22 Reward: -53 Result: 落在平台外 Loss: 0.1137 Epsilon: 0.896
+Episode: 23 Reward: -50 Result: 触地过快 Loss: 0.1259 Epsilon: 0.891
+Episode: 24 Reward: -55 Result: 落在平台外 Loss: 0.0885 Epsilon: 0.887
+Episode: 25 Reward: -50 Result: 落在平台外 Loss: 0.1068 Epsilon: 0.882
+Episode: 26 Reward: -56 Result: 飞出边界 Loss: 0.0892 Epsilon: 0.878
+Episode: 27 Reward: 97 Result: 软着陆 Loss: 0.1386 Epsilon: 0.873
+Episode: 28 Reward: -57 Result: 落在平台外 Loss: 0.156 Epsilon: 0.869
+Episode: 29 Reward: -50 Result: 触地过快 Loss: 0.1176 Epsilon: 0.865
+Episode: 30 Reward: -53 Result: 落在平台外 Loss: 0.1016 Epsilon: 0.860
+Episode: 31 Reward: -50 Result: 落在平台外 Loss: 0.1453 Epsilon: 0.856
+Episode: 32 Reward: -50 Result: 落在平台外 Loss: 0.0976 Epsilon: 0.852
+Episode: 33 Reward: -51 Result: 触地过快 Loss: 0.1177 Epsilon: 0.848
+Episode: 34 Reward: -52 Result: 落在平台外 Loss: 0.1313 Epsilon: 0.843
+Episode: 35 Reward: 99 Result: 软着陆 Loss: 0.1583 Epsilon: 0.839
+Episode: 36 Reward: -52 Result: 落在平台外 Loss: 0.0868 Epsilon: 0.835
+Episode: 37 Reward: -53 Result: 落在平台外 Loss: 0.1031 Epsilon: 0.831
+Episode: 38 Reward: -55 Result: 飞出边界 Loss: 0.1149 Epsilon: 0.827
+Episode: 39 Reward: -51 Result: 触地过快 Loss: 0.1328 Epsilon: 0.822
+Episode: 40 Reward: -50 Result: 触地过快 Loss: 0.1326 Epsilon: 0.818
+Episode: 41 Reward: -55 Result: 飞出边界 Loss: 0.1161 Epsilon: 0.814
+Episode: 42 Reward: 99 Result: 软着陆 Loss: 0.0605 Epsilon: 0.810
+Episode: 43 Reward: -52 Result: 触地过快 Loss: 0.0949 Epsilon: 0.806
+Episode: 44 Reward: 99 Result: 软着陆 Loss: 0.0809 Epsilon: 0.802
+Episode: 45 Reward: -50 Result: 落在平台外 Loss: 0.1123 Epsilon: 0.798
+Episode: 46 Reward: -50 Result: 落在平台外 Loss: 0.1042 Epsilon: 0.794
+Episode: 47 Reward: -60 Result: 飞出边界 Loss: 0.1336 Epsilon: 0.790
+Episode: 48 Reward: -50 Result: 触地过快 Loss: 0.088 Epsilon: 0.786
+Episode: 49 Reward: -52 Result: 落在平台外 Loss: 0.0786 Epsilon: 0.782
+Episode: 50 Reward: -56 Result: 落在平台外 Loss: 0.1035 Epsilon: 0.778
+Episode: 51 Reward: -51 Result: 落在平台外 Loss: 0.1499 Epsilon: 0.774
+Episode: 52 Reward: -50 Result: 落在平台外 Loss: 0.0889 Epsilon: 0.771
+Episode: 53 Reward: -51 Result: 落在平台外 Loss: 0.0744 Epsilon: 0.767
+Episode: 54 Reward: -50 Result: 落在平台外 Loss: 0.1472 Epsilon: 0.763
+Episode: 55 Reward: -52 Result: 触地过快 Loss: 0.0671 Epsilon: 0.759
+Episode: 56 Reward: -53 Result: 落在平台外 Loss: 0.0747 Epsilon: 0.755
+Episode: 57 Reward: -52 Result: 落在平台外 Loss: 0.0434 Epsilon: 0.751
+Episode: 58 Reward: -50 Result: 触地过快 Loss: 0.1275 Epsilon: 0.748
+Episode: 59 Reward: -53 Result: 落在平台外 Loss: 0.0938 Epsilon: 0.744
+Episode: 60 Reward: -61 Result: 飞出边界 Loss: 0.1338 Epsilon: 0.740
+Episode: 61 Reward: 99 Result: 软着陆 Loss: 0.1366 Epsilon: 0.737
+Episode: 62 Reward: -53 Result: 落在平台外 Loss: 0.0979 Epsilon: 0.733
+Episode: 63 Reward: -55 Result: 飞出边界 Loss: 0.1228 Epsilon: 0.729
+Episode: 64 Reward: -50 Result: 触地过快 Loss: 0.0881 Epsilon: 0.726
+Episode: 65 Reward: -52 Result: 落在平台外 Loss: 0.1448 Epsilon: 0.722
+Episode: 66 Reward: -60 Result: 飞出边界 Loss: 0.0943 Epsilon: 0.718
+Episode: 67 Reward: -58 Result: 飞出边界 Loss: 0.1161 Epsilon: 0.715
+Episode: 68 Reward: -51 Result: 触地过快 Loss: 0.139 Epsilon: 0.711
+Episode: 69 Reward: -50 Result: 触地过快 Loss: 0.0456 Epsilon: 0.708
+Episode: 70 Reward: -59 Result: 飞出边界 Loss: 0.0847 Epsilon: 0.704
+Episode: 71 Reward: -50 Result: 落在平台外 Loss: 0.1307 Epsilon: 0.701
+Episode: 72 Reward: -50 Result: 落在平台外 Loss: 0.1174 Epsilon: 0.697
+Episode: 73 Reward: -51 Result: 落在平台外 Loss: 0.0801 Epsilon: 0.694
+Episode: 74 Reward: -53 Result: 落在平台外 Loss: 0.1441 Epsilon: 0.690
+Episode: 75 Reward: -50 Result: 落在平台外 Loss: 0.131 Epsilon: 0.687
+Episode: 76 Reward: -51 Result: 落在平台外 Loss: 0.0715 Epsilon: 0.683
+Episode: 77 Reward: -54 Result: 落在平台外 Loss: 0.0456 Epsilon: 0.680
+Episode: 78 Reward: -51 Result: 触地过快 Loss: 0.0456 Epsilon: 0.676
+Episode: 79 Reward: -54 Result: 飞出边界 Loss: 0.0505 Epsilon: 0.673
+Episode: 80 Reward: -57 Result: 飞出边界 Loss: 0.0571 Epsilon: 0.670
+Episode: 81 Reward: -52 Result: 触地过快 Loss: 0.0753 Epsilon: 0.666
+Episode: 82 Reward: -54 Result: 落在平台外 Loss: 0.1377 Epsilon: 0.663
+Episode: 83 Reward: -56 Result: 落在平台外 Loss: 0.0929 Epsilon: 0.660
+Episode: 84 Reward: -50 Result: 触地过快 Loss: 0.1137 Epsilon: 0.656
+Episode: 85 Reward: -57 Result: 飞出边界 Loss: 0.1395 Epsilon: 0.653
+Episode: 86 Reward: -51 Result: 落在平台外 Loss: 0.0804 Epsilon: 0.650
+Episode: 87 Reward: -55 Result: 飞出边界 Loss: 0.1031 Epsilon: 0.647
+Episode: 88 Reward: -61 Result: 飞出边界 Loss: 0.1002 Epsilon: 0.643
+Episode: 89 Reward: 99 Result: 软着陆 Loss: 0.0916 Epsilon: 0.640
+Episode: 90 Reward: -52 Result: 落在平台外 Loss: 0.0761 Epsilon: 0.637
+Episode: 91 Reward: -51 Result: 落在平台外 Loss: 0.1073 Epsilon: 0.634
+Episode: 92 Reward: -65 Result: 飞出边界 Loss: 0.0508 Epsilon: 0.631
+Episode: 93 Reward: -50 Result: 落在平台外 Loss: 0.0839 Epsilon: 0.627
+Episode: 94 Reward: -66 Result: 飞出边界 Loss: 0.084 Epsilon: 0.624
+Episode: 95 Reward: -57 Result: 飞出边界 Loss: 0.0356 Epsilon: 0.621
+Episode: 96 Reward: -57 Result: 飞出边界 Loss: 0.0782 Epsilon: 0.618
+Episode: 97 Reward: -61 Result: 飞出边界 Loss: 0.047 Epsilon: 0.615
+Episode: 98 Reward: -55 Result: 落在平台外 Loss: 0.0385 Epsilon: 0.612
+Episode: 99 Reward: -65 Result: 飞出边界 Loss: 0.0348 Epsilon: 0.609
+Episode: 100 Reward: -53 Result: 落在平台外 Loss: 0.0308 Epsilon: 0.606
+Recent 100 Success Rate: 8.00%
+Episode: 101 Reward: -50 Result: 触地过快 Loss: 0.1274 Epsilon: 0.603
+Episode: 102 Reward: 99 Result: 软着陆 Loss: 0.118 Epsilon: 0.600
+Episode: 103 Reward: -53 Result: 落在平台外 Loss: 0.1202 Epsilon: 0.597
+Episode: 104 Reward: -58 Result: 落在平台外 Loss: 0.0195 Epsilon: 0.594
+Episode: 105 Reward: -59 Result: 飞出边界 Loss: 0.0799 Epsilon: 0.591
+Episode: 106 Reward: -55 Result: 飞出边界 Loss: 0.1042 Epsilon: 0.588
+Episode: 107 Reward: -52 Result: 触地过快 Loss: 0.0256 Epsilon: 0.585
+Episode: 108 Reward: -52 Result: 落在平台外 Loss: 0.0146 Epsilon: 0.582
+Episode: 109 Reward: -58 Result: 飞出边界 Loss: 0.0298 Epsilon: 0.579
+Episode: 110 Reward: -58 Result: 飞出边界 Loss: 0.0433 Epsilon: 0.576
+Episode: 111 Reward: -50 Result: 落在平台外 Loss: 0.064 Epsilon: 0.573
+Episode: 112 Reward: -63 Result: 飞出边界 Loss: 0.1005 Epsilon: 0.570
+Episode: 113 Reward: -51 Result: 落在平台外 Loss: 0.0262 Epsilon: 0.568
+Episode: 114 Reward: -51 Result: 落在平台外 Loss: 0.0808 Epsilon: 0.565
+Episode: 115 Reward: -63 Result: 飞出边界 Loss: 0.0745 Epsilon: 0.562
+Episode: 116 Reward: -58 Result: 飞出边界 Loss: 0.1083 Epsilon: 0.559
+Episode: 117 Reward: -50 Result: 触地过快 Loss: 0.0256 Epsilon: 0.556
+Episode: 118 Reward: -50 Result: 落在平台外 Loss: 0.0627 Epsilon: 0.554
+Episode: 119 Reward: -67 Result: 飞出边界 Loss: 0.0713 Epsilon: 0.551
+Episode: 120 Reward: -50 Result: 落在平台外 Loss: 0.0378 Epsilon: 0.548
+Episode: 121 Reward: -50 Result: 落在平台外 Loss: 0.0979 Epsilon: 0.545
+Episode: 122 Reward: -56 Result: 飞出边界 Loss: 0.0692 Epsilon: 0.543
+Episode: 123 Reward: 99 Result: 软着陆 Loss: 0.0665 Epsilon: 0.540
+Episode: 124 Reward: -61 Result: 飞出边界 Loss: 0.0913 Epsilon: 0.537
+Episode: 125 Reward: -50 Result: 触地过快 Loss: 0.1717 Epsilon: 0.534
+Episode: 126 Reward: -50 Result: 触地过快 Loss: 0.0112 Epsilon: 0.532
+Episode: 127 Reward: -59 Result: 飞出边界 Loss: 0.0321 Epsilon: 0.529
+Episode: 128 Reward: -50 Result: 触地过快 Loss: 0.0758 Epsilon: 0.526
+Episode: 129 Reward: -50 Result: 落在平台外 Loss: 0.0226 Epsilon: 0.524
+Episode: 130 Reward: -52 Result: 落在平台外 Loss: 0.0624 Epsilon: 0.521
+Episode: 131 Reward: -65 Result: 飞出边界 Loss: 0.0279 Epsilon: 0.519
+Episode: 132 Reward: -51 Result: 落在平台外 Loss: 0.0639 Epsilon: 0.516
+Episode: 133 Reward: -58 Result: 飞出边界 Loss: 0.0659 Epsilon: 0.513
+Episode: 134 Reward: -50 Result: 落在平台外 Loss: 0.0435 Epsilon: 0.511
+Episode: 135 Reward: -50 Result: 落在平台外 Loss: 0.0464 Epsilon: 0.508
+Episode: 136 Reward: -63 Result: 落在平台外 Loss: 0.0323 Epsilon: 0.506
+Episode: 137 Reward: -62 Result: 落在平台外 Loss: 0.0252 Epsilon: 0.503
+Episode: 138 Reward: -50 Result: 落在平台外 Loss: 0.044 Epsilon: 0.501
+Episode: 139 Reward: -52 Result: 落在平台外 Loss: 0.0176 Epsilon: 0.498
+Episode: 140 Reward: -79 Result: 超时 Loss: 0.068 Epsilon: 0.496
+Episode: 141 Reward: -72 Result: 落在平台外 Loss: 0.0599 Epsilon: 0.493
+Episode: 142 Reward: -52 Result: 落在平台外 Loss: 0.0275 Epsilon: 0.491
+Episode: 143 Reward: -50 Result: 触地过快 Loss: 0.0184 Epsilon: 0.488
+Episode: 144 Reward: -58 Result: 飞出边界 Loss: 0.0489 Epsilon: 0.486
+Episode: 145 Reward: -64 Result: 飞出边界 Loss: 0.1001 Epsilon: 0.483
+Episode: 146 Reward: -51 Result: 落在平台外 Loss: 0.1173 Epsilon: 0.481
+Episode: 147 Reward: -63 Result: 飞出边界 Loss: 0.0185 Epsilon: 0.479
+Episode: 148 Reward: -52 Result: 落在平台外 Loss: 0.0099 Epsilon: 0.476
+Episode: 149 Reward: -61 Result: 飞出边界 Loss: 0.0145 Epsilon: 0.474
+Episode: 150 Reward: -52 Result: 落在平台外 Loss: 0.0093 Epsilon: 0.471
+Episode: 151 Reward: -54 Result: 飞出边界 Loss: 0.0264 Epsilon: 0.469
+Episode: 152 Reward: -51 Result: 落在平台外 Loss: 0.0696 Epsilon: 0.467
+Episode: 153 Reward: -58 Result: 落在平台外 Loss: 0.019 Epsilon: 0.464
+Episode: 154 Reward: -52 Result: 落在平台外 Loss: 0.0205 Epsilon: 0.462
+Episode: 155 Reward: -51 Result: 落在平台外 Loss: 0.0259 Epsilon: 0.460
+Episode: 156 Reward: -68 Result: 飞出边界 Loss: 0.0146 Epsilon: 0.458
+Episode: 157 Reward: -76 Result: 飞出边界 Loss: 0.0168 Epsilon: 0.455
+Episode: 158 Reward: -56 Result: 飞出边界 Loss: 0.0149 Epsilon: 0.453
+Episode: 159 Reward: -58 Result: 飞出边界 Loss: 0.0236 Epsilon: 0.451
+Episode: 160 Reward: -51 Result: 落在平台外 Loss: 0.0227 Epsilon: 0.448
+Episode: 161 Reward: -76 Result: 飞出边界 Loss: 0.0186 Epsilon: 0.446
+Episode: 162 Reward: 97 Result: 软着陆 Loss: 0.0371 Epsilon: 0.444
+Episode: 163 Reward: -73 Result: 飞出边界 Loss: 0.0583 Epsilon: 0.442
+Episode: 164 Reward: -51 Result: 落在平台外 Loss: 0.0177 Epsilon: 0.440
+Episode: 165 Reward: -60 Result: 飞出边界 Loss: 0.0674 Epsilon: 0.437
+Episode: 166 Reward: -65 Result: 落在平台外 Loss: 0.1065 Epsilon: 0.435
+Episode: 167 Reward: -79 Result: 超时 Loss: 0.0625 Epsilon: 0.433
+Episode: 168 Reward: -50 Result: 触地过快 Loss: 0.0437 Epsilon: 0.431
+Episode: 169 Reward: -56 Result: 飞出边界 Loss: 0.0184 Epsilon: 0.429
+Episode: 170 Reward: -53 Result: 落在平台外 Loss: 0.0067 Epsilon: 0.427
+Episode: 171 Reward: -71 Result: 飞出边界 Loss: 0.0289 Epsilon: 0.424
+Episode: 172 Reward: -57 Result: 飞出边界 Loss: 0.0168 Epsilon: 0.422
+Episode: 173 Reward: -79 Result: 超时 Loss: 0.015 Epsilon: 0.420
+Episode: 174 Reward: -52 Result: 落在平台外 Loss: 0.0577 Epsilon: 0.418
+Episode: 175 Reward: -57 Result: 飞出边界 Loss: 0.0219 Epsilon: 0.416
+Episode: 176 Reward: -79 Result: 超时 Loss: 0.1128 Epsilon: 0.414
+Episode: 177 Reward: -57 Result: 飞出边界 Loss: 0.0574 Epsilon: 0.412
+Episode: 178 Reward: -62 Result: 飞出边界 Loss: 0.013 Epsilon: 0.410
+Episode: 179 Reward: -62 Result: 飞出边界 Loss: 0.0157 Epsilon: 0.408
+Episode: 180 Reward: -50 Result: 触地过快 Loss: 0.0115 Epsilon: 0.406
+Episode: 181 Reward: -51 Result: 落在平台外 Loss: 0.0123 Epsilon: 0.404
+Episode: 182 Reward: -60 Result: 落在平台外 Loss: 0.0122 Epsilon: 0.402
+Episode: 183 Reward: -54 Result: 落在平台外 Loss: 0.0492 Epsilon: 0.400
+Episode: 184 Reward: -61 Result: 飞出边界 Loss: 0.0629 Epsilon: 0.398
+Episode: 185 Reward: -57 Result: 飞出边界 Loss: 0.0217 Epsilon: 0.396
+Episode: 186 Reward: -59 Result: 飞出边界 Loss: 0.009 Epsilon: 0.394
+Episode: 187 Reward: -56 Result: 飞出边界 Loss: 0.0459 Epsilon: 0.392
+Episode: 188 Reward: -58 Result: 落在平台外 Loss: 0.0062 Epsilon: 0.390
+Episode: 189 Reward: -51 Result: 落在平台外 Loss: 0.0635 Epsilon: 0.388
+Episode: 190 Reward: -50 Result: 落在平台外 Loss: 0.054 Epsilon: 0.386
+Episode: 191 Reward: -52 Result: 触地过快 Loss: 0.0158 Epsilon: 0.384
+Episode: 192 Reward: -59 Result: 飞出边界 Loss: 0.0649 Epsilon: 0.382
+Episode: 193 Reward: 97 Result: 软着陆 Loss: 0.0081 Epsilon: 0.380
+Episode: 194 Reward: -61 Result: 飞出边界 Loss: 0.0103 Epsilon: 0.378
+Episode: 195 Reward: -57 Result: 飞出边界 Loss: 0.049 Epsilon: 0.376
+Episode: 196 Reward: -50 Result: 触地过快 Loss: 0.0091 Epsilon: 0.374
+Episode: 197 Reward: -79 Result: 落在平台外 Loss: 0.0072 Epsilon: 0.373
+Episode: 198 Reward: 98 Result: 软着陆 Loss: 0.0138 Epsilon: 0.371
+Episode: 199 Reward: -59 Result: 飞出边界 Loss: 0.0114 Epsilon: 0.369
+Episode: 200 Reward: -59 Result: 飞出边界 Loss: 0.0156 Epsilon: 0.367
+Recent 100 Success Rate: 5.00%
+Checkpoint Episode: 200 | Model Saved: output/dqn_v11_diverse_seed21_20261203_061928_773077_ep200.pt
+Demo START: (-2, 4, 0, 2)
+Step: 1 Action: 向上推 State: (-2, 3, 0, 1)
+Step: 2 Action: 向上推 State: (-2, 3, 0, 0)
+Step: 3 Action: 向上推 State: (-2, 4, 0, -1)
+Step: 4 Action: 向上推 State: (-2, 6, 0, -2)
+Step: 5 Action: 关推进器 State: (-2, 7, 0, -1)
+Step: 6 Action: 关推进器 State: (-2, 7, 0, 0)
+Step: 7 Action: 关推进器 State: (-2, 6, 0, 1)
+Step: 8 Action: 向上推 State: (-2, 6, 0, 0)
+Step: 9 Action: 向上推 State: (-2, 7, 0, -1)
+Step: 10 Action: 关推进器 State: (-2, 7, 0, 0)
+Step: 11 Action: 关推进器 State: (-2, 6, 0, 1)
+Step: 12 Action: 向上推 State: (-2, 6, 0, 0)
+Step: 13 Action: 向上推 State: (-2, 7, 0, -1)
+Step: 14 Action: 关推进器 State: (-2, 7, 0, 0)
+Step: 15 Action: 关推进器 State: (-2, 6, 0, 1)
+Step: 16 Action: 向上推 State: (-2, 6, 0, 0)
+Step: 17 Action: 向上推 State: (-2, 7, 0, -1)
+Step: 18 Action: 关推进器 State: (-2, 7, 0, 0)
+Step: 19 Action: 关推进器 State: (-2, 6, 0, 1)
+Step: 20 Action: 向上推 State: (-2, 6, 0, 0)
+Step: 21 Action: 向上推 State: (-2, 7, 0, -1)
+Step: 22 Action: 关推进器 State: (-2, 7, 0, 0)
+Step: 23 Action: 关推进器 State: (-2, 6, 0, 1)
+Step: 24 Action: 向上推 State: (-2, 6, 0, 0)
+Step: 25 Action: 向上推 State: (-2, 7, 0, -1)
+Step: 26 Action: 关推进器 State: (-2, 7, 0, 0)
+Step: 27 Action: 关推进器 State: (-2, 6, 0, 1)
+Step: 28 Action: 向上推 State: (-2, 6, 0, 0)
+Step: 29 Action: 向上推 State: (-2, 7, 0, -1)
+Step: 30 Action: 关推进器 State: (-2, 7, 0, 0)
+Demo Result: 超时 | Demo Reward: -79
+Episode: 201 Reward: -79 Result: 超时 Loss: 0.0502 Epsilon: 0.365
+Episode: 202 Reward: -76 Result: 落在平台外 Loss: 0.0453 Epsilon: 0.363
+Episode: 203 Reward: -79 Result: 超时 Loss: 0.0051 Epsilon: 0.361
+Episode: 204 Reward: -67 Result: 落在平台外 Loss: 0.0102 Epsilon: 0.360
+Episode: 205 Reward: -52 Result: 落在平台外 Loss: 0.0064 Epsilon: 0.358
+Episode: 206 Reward: -79 Result: 超时 Loss: 0.0179 Epsilon: 0.356
+Episode: 207 Reward: -69 Result: 触地过快 Loss: 0.0065 Epsilon: 0.354
+Episode: 208 Reward: -72 Result: 落在平台外 Loss: 0.0152 Epsilon: 0.353
+Episode: 209 Reward: -52 Result: 落在平台外 Loss: 0.009 Epsilon: 0.351
+Episode: 210 Reward: -74 Result: 飞出边界 Loss: 0.0096 Epsilon: 0.349
+Episode: 211 Reward: -79 Result: 超时 Loss: 0.0132 Epsilon: 0.347
+Episode: 212 Reward: -79 Result: 超时 Loss: 0.0039 Epsilon: 0.346
+Episode: 213 Reward: -67 Result: 飞出边界 Loss: 0.0137 Epsilon: 0.344
+Episode: 214 Reward: -79 Result: 超时 Loss: 0.0109 Epsilon: 0.342
+Episode: 215 Reward: -51 Result: 落在平台外 Loss: 0.0027 Epsilon: 0.340
+Episode: 216 Reward: -50 Result: 触地过快 Loss: 0.0243 Epsilon: 0.339
+Episode: 217 Reward: -61 Result: 落在平台外 Loss: 0.0111 Epsilon: 0.337
+Episode: 218 Reward: -70 Result: 飞出边界 Loss: 0.0124 Epsilon: 0.335
+Episode: 219 Reward: -62 Result: 飞出边界 Loss: 0.0078 Epsilon: 0.334
+Episode: 220 Reward: -50 Result: 落在平台外 Loss: 0.0467 Epsilon: 0.332
+Episode: 221 Reward: -79 Result: 超时 Loss: 0.0028 Epsilon: 0.330
+Episode: 222 Reward: -64 Result: 落在平台外 Loss: 0.0035 Epsilon: 0.329
+Episode: 223 Reward: -79 Result: 超时 Loss: 0.0551 Epsilon: 0.327
+Episode: 224 Reward: -59 Result: 落在平台外 Loss: 0.0123 Epsilon: 0.325
+Episode: 225 Reward: -51 Result: 落在平台外 Loss: 0.0063 Epsilon: 0.324
+Episode: 226 Reward: -50 Result: 落在平台外 Loss: 0.0068 Epsilon: 0.322
+Episode: 227 Reward: -79 Result: 超时 Loss: 0.0073 Epsilon: 0.321
+Episode: 228 Reward: -79 Result: 超时 Loss: 0.0034 Epsilon: 0.319
+Episode: 229 Reward: -50 Result: 触地过快 Loss: 0.0059 Epsilon: 0.317
+Episode: 230 Reward: -50 Result: 落在平台外 Loss: 0.003 Epsilon: 0.316
+Episode: 231 Reward: -68 Result: 飞出边界 Loss: 0.0052 Epsilon: 0.314
+Episode: 232 Reward: -50 Result: 落在平台外 Loss: 0.0019 Epsilon: 0.313
+Episode: 233 Reward: 75 Result: 软着陆 Loss: 0.0038 Epsilon: 0.311
+Episode: 234 Reward: -52 Result: 落在平台外 Loss: 0.0081 Epsilon: 0.309
+Episode: 235 Reward: -79 Result: 超时 Loss: 0.01 Epsilon: 0.308
+Episode: 236 Reward: -79 Result: 超时 Loss: 0.0094 Epsilon: 0.306
+Episode: 237 Reward: -78 Result: 飞出边界 Loss: 0.0041 Epsilon: 0.305
+Episode: 238 Reward: -79 Result: 超时 Loss: 0.0015 Epsilon: 0.303
+Episode: 239 Reward: -62 Result: 触地过快 Loss: 0.0049 Epsilon: 0.302
+Episode: 240 Reward: -79 Result: 超时 Loss: 0.0015 Epsilon: 0.300
+Episode: 241 Reward: -65 Result: 落在平台外 Loss: 0.0054 Epsilon: 0.299
+Episode: 242 Reward: -57 Result: 落在平台外 Loss: 0.0045 Epsilon: 0.297
+Episode: 243 Reward: -79 Result: 超时 Loss: 0.0059 Epsilon: 0.296
+Episode: 244 Reward: -79 Result: 超时 Loss: 0.0086 Epsilon: 0.294
+Episode: 245 Reward: -52 Result: 落在平台外 Loss: 0.0043 Epsilon: 0.293
+Episode: 246 Reward: -66 Result: 触地过快 Loss: 0.0038 Epsilon: 0.291
+Episode: 247 Reward: -79 Result: 超时 Loss: 0.0097 Epsilon: 0.290
+Episode: 248 Reward: -68 Result: 落在平台外 Loss: 0.0045 Epsilon: 0.288
+Episode: 249 Reward: -50 Result: 触地过快 Loss: 0.0465 Epsilon: 0.287
+Episode: 250 Reward: -79 Result: 超时 Loss: 0.0048 Epsilon: 0.286
+Episode: 251 Reward: -70 Result: 落在平台外 Loss: 0.0052 Epsilon: 0.284
+Episode: 252 Reward: -76 Result: 触地过快 Loss: 0.0086 Epsilon: 0.283
+Episode: 253 Reward: -79 Result: 超时 Loss: 0.0089 Epsilon: 0.281
+Episode: 254 Reward: -51 Result: 触地过快 Loss: 0.0415 Epsilon: 0.280
+Episode: 255 Reward: 98 Result: 软着陆 Loss: 0.0025 Epsilon: 0.279
+Episode: 256 Reward: -79 Result: 超时 Loss: 0.001 Epsilon: 0.277
+Episode: 257 Reward: -79 Result: 超时 Loss: 0.0069 Epsilon: 0.276
+Episode: 258 Reward: -74 Result: 落在平台外 Loss: 0.051 Epsilon: 0.274
+Episode: 259 Reward: -79 Result: 超时 Loss: 0.0438 Epsilon: 0.273
+Episode: 260 Reward: -54 Result: 落在平台外 Loss: 0.0026 Epsilon: 0.272
+Episode: 261 Reward: -79 Result: 超时 Loss: 0.0005 Epsilon: 0.270
+Episode: 262 Reward: -79 Result: 超时 Loss: 0.0033 Epsilon: 0.269
+Episode: 263 Reward: -79 Result: 超时 Loss: 0.0159 Epsilon: 0.268
+Episode: 264 Reward: -74 Result: 飞出边界 Loss: 0.0456 Epsilon: 0.266
+Episode: 265 Reward: -50 Result: 落在平台外 Loss: 0.0062 Epsilon: 0.265
+Episode: 266 Reward: -79 Result: 超时 Loss: 0.0082 Epsilon: 0.264
+Episode: 267 Reward: -50 Result: 落在平台外 Loss: 0.0413 Epsilon: 0.262
+Episode: 268 Reward: -79 Result: 超时 Loss: 0.0084 Epsilon: 0.261
+Episode: 269 Reward: -75 Result: 落在平台外 Loss: 0.0125 Epsilon: 0.260
+Episode: 270 Reward: -56 Result: 触地过快 Loss: 0.0014 Epsilon: 0.258
+Episode: 271 Reward: -79 Result: 超时 Loss: 0.0029 Epsilon: 0.257
+Episode: 272 Reward: -79 Result: 超时 Loss: 0.0032 Epsilon: 0.256
+Episode: 273 Reward: 97 Result: 软着陆 Loss: 0.005 Epsilon: 0.255
+Episode: 274 Reward: -79 Result: 超时 Loss: 0.0013 Epsilon: 0.253
+Episode: 275 Reward: -50 Result: 落在平台外 Loss: 0.0044 Epsilon: 0.252
+Episode: 276 Reward: -51 Result: 落在平台外 Loss: 0.0086 Epsilon: 0.251
+Episode: 277 Reward: -79 Result: 超时 Loss: 0.0009 Epsilon: 0.249
+Episode: 278 Reward: -79 Result: 超时 Loss: 0.002 Epsilon: 0.248
+Episode: 279 Reward: -73 Result: 落在平台外 Loss: 0.0473 Epsilon: 0.247
+Episode: 280 Reward: -79 Result: 超时 Loss: 0.0025 Epsilon: 0.246
+Episode: 281 Reward: -79 Result: 超时 Loss: 0.0145 Epsilon: 0.245
+Episode: 282 Reward: -79 Result: 超时 Loss: 0.0037 Epsilon: 0.243

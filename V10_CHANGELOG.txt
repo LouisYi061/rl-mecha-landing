@@ -1,0 +1,10 @@
+V10 - Scaled learning rewards / success bonus
+Parent: dqn_v9.py (V9, unchanged on disk).
+[V10] Store reward/100 in replay buffer. Optional success bonus multiplies only soft-landing reward (1 or 2). Original environment rewards and demo return remain +100/-50/-1 for comparable evaluation. This changes the training objective when bonus=2, not simply the numerical scale.
+[V10] Add --success-bonus {1,2}, default 1. Both experiments use bounded environment by default. Unique timestamped filenames include bonus. Existing --unbounded is preserved.
+[V9 retained] 800 episodes, epsilon decay .995, seed 42, input divisor 10, 4-24-4 network, Adam .001, MSE, replay 5000, batch 32, hard target update every 100 optimizer updates, no clipping, checkpoint every 200 episodes. No reward shaping or prioritized replay.
+Pretest: exact generated V10 source, reconstructed environment from previous project rules, PyTorch 2.10.0 CPU, seed 42. Syntax check and both complete training runs passed.
+A bonus1: 445/800 successes (55.625%); last 100: 96%; 3689 updates; checkpoint 200 timeout, 400/600/800 success (return 98).
+B bonus2: 443/800 successes (55.375%); last 100: 93%; 3649 updates; checkpoint 200 timeout, 400/600/800 success (return 98).
+Per-100 success counts A: 6,3,28,56,83,85,88,96. B: 7,12,25,48,78,89,91,93.
+Interpretation: both learn in reconstructed environment; larger bonus not demonstrably better at one seed. Prefer A for fewer assumptions. No ground-truth Q-table used in DQN training. Local reproduction and multi-seed validation still pending. Fixed start does not establish generalization. V1-V9 source/logs unchanged.

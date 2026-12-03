@@ -1,0 +1,13 @@
+V9 — Simplified DQN (single source file)
+
+[V9] 800 episodes; epsilon decay 0.995; checkpoint every 200 episodes.
+[V9] Default bounded environment: airborne abs(x)>10 or height>10 terminates with -50. Use --unbounded for the original environment. Landing classification takes precedence over boundary checks. Existing environment.py remains unchanged.
+[V2 -> V8-A -> V9] No gradient clipping or gradient statistics. Retain finite-loss and checkpoint parameter checks.
+[V1/V3/V4/V7] Preserve 4-24-4 ReLU network, Adam lr=0.001, MSE, replay capacity 5000, batch size 32, target synchronization every 100 optimizer steps, gamma=0.99, state divisor 10, seed 42, terminal rewards +100/-50 and step reward -1.
+[V9] Each run writes unique timestamped logs and weights, with mode in filename. No previous models loaded.
+
+Development verification (reconstructed environment, CPU PyTorch 2.10.0, NOT user's local run):
+Bounded: 27/800 successes (3.375%), greedy demos 0/4, 2934 optimizer updates.
+Original: 16/800 successes (2%), greedy demos 0/4, 6186 optimizer updates.
+Both completed 800 episodes and checkpoint finite-parameter checks.
+Limitation: one fixed start and one seed; no stable successful greedy policy. Bounded task differs from original. Local reproduction pending.
