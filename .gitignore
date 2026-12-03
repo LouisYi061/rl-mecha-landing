@@ -6,3 +6,27 @@ __pycache__/
 output/
 .env
 .env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+.uv-cache/
+
+# Local credentials and private notes
+.aws/
+.ssh/
+.netrc
+.pypirc
+.npmrc
+.git-credentials
+credentials.json
+credentials.*.json
+secrets.json
+secrets.toml
+*.pem
+*.key
+id_ed25519
+id_rsa
+personal/
+private/
