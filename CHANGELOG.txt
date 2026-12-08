@@ -84,3 +84,11 @@ V6-B: same as A; nonterminal reward = -1 + 2*(abs(x)-abs(next_x)).
 Both: 2000 episodes, seed42, same V5 DQN configuration; fresh initialization.
 Purpose: test terminal reward design, then horizontal progress feedback.
 Result: pending. Compare landing success and greedy demos, not raw rewards across scales.
+
+2026-12-08 — Robustness Experiment (evaluation of frozen V7 / V10-A / V11)
+Added a common bounded evaluator, time-phase BFS, table lookup accounting, interactive wind controls and five plots.
+Tested final and intermediate Mac checkpoints at 20 held-out positions and the original start.
+Intermittent impulses begin at step 3. With calm / intermittent left / intermittent right / constant left / constant right,
+held-out wins were 0/20 for the table in every condition, 30/40/28/11/3 per 100 for V10-A and 85/58/68/0/1 per 100 for V11.
+11/20 and 10/20 positions were feasible in constant left and right wind. See README for controls, limits and uv commands.
+Captured run: experiments/robustness/20261208T071618_812085Z.

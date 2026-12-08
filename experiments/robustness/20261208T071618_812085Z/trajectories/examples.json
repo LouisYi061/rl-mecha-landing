@@ -1,0 +1,1102 @@
+[
+  {
+    "experiment": "wind",
+    "group": "held-out",
+    "model": "Q-learning",
+    "seed": 42,
+    "x": -3,
+    "height": 4,
+    "vx": 0,
+    "vy": 2,
+    "wind": "Intermittent Right",
+    "feasible": 1,
+    "outcome": "Outside Platform",
+    "total_reward": -51,
+    "steps": 2,
+    "known": 0,
+    "unknown": 2,
+    "unknown_action_0": 2,
+    "unknown_action_1": 0,
+    "unknown_action_2": 0,
+    "unknown_action_3": 0,
+    "ticks": [
+      {
+        "tick": 1,
+        "state": [
+          -3,
+          4,
+          0,
+          2
+        ],
+        "action": 0,
+        "known": false,
+        "wind": 0,
+        "next_state": [
+          -3,
+          1,
+          0,
+          3
+        ],
+        "reward": -1,
+        "total": -1,
+        "result": "In flight"
+      },
+      {
+        "tick": 2,
+        "state": [
+          -3,
+          1,
+          0,
+          3
+        ],
+        "action": 0,
+        "known": false,
+        "wind": 0,
+        "next_state": [
+          -3,
+          0,
+          0,
+          4
+        ],
+        "reward": -50,
+        "total": -51,
+        "result": "Outside Platform"
+      }
+    ]
+  },
+  {
+    "experiment": "wind",
+    "group": "held-out",
+    "model": "V10-A",
+    "seed": 42,
+    "x": -3,
+    "height": 4,
+    "vx": 0,
+    "vy": 2,
+    "wind": "Intermittent Right",
+    "feasible": 1,
+    "outcome": "Timeout",
+    "total_reward": -79,
+    "steps": 30,
+    "known": 0,
+    "unknown": 0,
+    "unknown_action_0": 0,
+    "unknown_action_1": 0,
+    "unknown_action_2": 0,
+    "unknown_action_3": 0,
+    "ticks": [
+      {
+        "tick": 1,
+        "state": [
+          -3,
+          4,
+          0,
+          2
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          -2,
+          2,
+          1,
+          2
+        ],
+        "reward": -1,
+        "total": -1,
+        "result": "In flight"
+      },
+      {
+        "tick": 2,
+        "state": [
+          -2,
+          2,
+          1,
+          2
+        ],
+        "action": 1,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "reward": -1,
+        "total": -2,
+        "result": "In flight"
+      },
+      {
+        "tick": 3,
+        "state": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "action": 1,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -3,
+        "result": "In flight"
+      },
+      {
+        "tick": 4,
+        "state": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "reward": -1,
+        "total": -4,
+        "result": "In flight"
+      },
+      {
+        "tick": 5,
+        "state": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -5,
+        "result": "In flight"
+      },
+      {
+        "tick": 6,
+        "state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -6,
+        "result": "In flight"
+      },
+      {
+        "tick": 7,
+        "state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "reward": -1,
+        "total": -7,
+        "result": "In flight"
+      },
+      {
+        "tick": 8,
+        "state": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          -1,
+          1,
+          -2,
+          0
+        ],
+        "reward": -1,
+        "total": -8,
+        "result": "In flight"
+      },
+      {
+        "tick": 9,
+        "state": [
+          -1,
+          1,
+          -2,
+          0
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -9,
+        "result": "In flight"
+      },
+      {
+        "tick": 10,
+        "state": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "action": 1,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          -1,
+          2,
+          0,
+          -1
+        ],
+        "reward": -1,
+        "total": -10,
+        "result": "In flight"
+      },
+      {
+        "tick": 11,
+        "state": [
+          -1,
+          2,
+          0,
+          -1
+        ],
+        "action": 0,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          -1,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -11,
+        "result": "In flight"
+      },
+      {
+        "tick": 12,
+        "state": [
+          -1,
+          2,
+          0,
+          0
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -12,
+        "result": "In flight"
+      },
+      {
+        "tick": 13,
+        "state": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          2,
+          1,
+          0
+        ],
+        "reward": -1,
+        "total": -13,
+        "result": "In flight"
+      },
+      {
+        "tick": 14,
+        "state": [
+          2,
+          2,
+          1,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -14,
+        "result": "In flight"
+      },
+      {
+        "tick": 15,
+        "state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -15,
+        "result": "In flight"
+      },
+      {
+        "tick": 16,
+        "state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          1,
+          2,
+          -1,
+          0
+        ],
+        "reward": -1,
+        "total": -16,
+        "result": "In flight"
+      },
+      {
+        "tick": 17,
+        "state": [
+          1,
+          2,
+          -1,
+          0
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -17,
+        "result": "In flight"
+      },
+      {
+        "tick": 18,
+        "state": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -18,
+        "result": "In flight"
+      },
+      {
+        "tick": 19,
+        "state": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          0,
+          2,
+          -1,
+          0
+        ],
+        "reward": -1,
+        "total": -19,
+        "result": "In flight"
+      },
+      {
+        "tick": 20,
+        "state": [
+          0,
+          2,
+          -1,
+          0
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -20,
+        "result": "In flight"
+      },
+      {
+        "tick": 21,
+        "state": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          2,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -21,
+        "result": "In flight"
+      },
+      {
+        "tick": 22,
+        "state": [
+          2,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "reward": -1,
+        "total": -22,
+        "result": "In flight"
+      },
+      {
+        "tick": 23,
+        "state": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          3,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -23,
+        "result": "In flight"
+      },
+      {
+        "tick": 24,
+        "state": [
+          3,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          3,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -24,
+        "result": "In flight"
+      },
+      {
+        "tick": 25,
+        "state": [
+          3,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          2,
+          -1,
+          0
+        ],
+        "reward": -1,
+        "total": -25,
+        "result": "In flight"
+      },
+      {
+        "tick": 26,
+        "state": [
+          2,
+          2,
+          -1,
+          0
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -26,
+        "result": "In flight"
+      },
+      {
+        "tick": 27,
+        "state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -27,
+        "result": "In flight"
+      },
+      {
+        "tick": 28,
+        "state": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          1,
+          2,
+          -1,
+          0
+        ],
+        "reward": -1,
+        "total": -28,
+        "result": "In flight"
+      },
+      {
+        "tick": 29,
+        "state": [
+          1,
+          2,
+          -1,
+          0
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -29,
+        "result": "In flight"
+      },
+      {
+        "tick": 30,
+        "state": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "reward": -50,
+        "total": -79,
+        "result": "Timeout"
+      }
+    ]
+  },
+  {
+    "experiment": "wind",
+    "group": "held-out",
+    "model": "V11",
+    "seed": 42,
+    "x": -3,
+    "height": 4,
+    "vx": 0,
+    "vy": 2,
+    "wind": "Intermittent Right",
+    "feasible": 1,
+    "outcome": "Soft Landing",
+    "total_reward": 93,
+    "steps": 8,
+    "known": 0,
+    "unknown": 0,
+    "unknown_action_0": 0,
+    "unknown_action_1": 0,
+    "unknown_action_2": 0,
+    "unknown_action_3": 0,
+    "ticks": [
+      {
+        "tick": 1,
+        "state": [
+          -3,
+          4,
+          0,
+          2
+        ],
+        "action": 3,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          -2,
+          2,
+          1,
+          2
+        ],
+        "reward": -1,
+        "total": -1,
+        "result": "In flight"
+      },
+      {
+        "tick": 2,
+        "state": [
+          -2,
+          2,
+          1,
+          2
+        ],
+        "action": 1,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "reward": -1,
+        "total": -2,
+        "result": "In flight"
+      },
+      {
+        "tick": 3,
+        "state": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "action": 1,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -3,
+        "result": "In flight"
+      },
+      {
+        "tick": 4,
+        "state": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "reward": -1,
+        "total": -4,
+        "result": "In flight"
+      },
+      {
+        "tick": 5,
+        "state": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -5,
+        "result": "In flight"
+      },
+      {
+        "tick": 6,
+        "state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "reward": -1,
+        "total": -6,
+        "result": "In flight"
+      },
+      {
+        "tick": 7,
+        "state": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "reward": -1,
+        "total": -7,
+        "result": "In flight"
+      },
+      {
+        "tick": 8,
+        "state": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "action": 0,
+        "known": null,
+        "wind": 0,
+        "next_state": [
+          0,
+          0,
+          -1,
+          1
+        ],
+        "reward": 100,
+        "total": 93,
+        "result": "Soft Landing"
+      }
+    ]
+  },
+  {
+    "experiment": "wind",
+    "group": "held-out",
+    "model": "V11",
+    "seed": 42,
+    "x": -3,
+    "height": 3,
+    "vx": 0,
+    "vy": 2,
+    "wind": "Constant Right",
+    "feasible": 1,
+    "outcome": "Out of Bounds",
+    "total_reward": -57,
+    "steps": 8,
+    "known": 0,
+    "unknown": 0,
+    "unknown_action_0": 0,
+    "unknown_action_1": 0,
+    "unknown_action_2": 0,
+    "unknown_action_3": 0,
+    "ticks": [
+      {
+        "tick": 1,
+        "state": [
+          -3,
+          3,
+          0,
+          2
+        ],
+        "action": 1,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          -2,
+          2,
+          1,
+          1
+        ],
+        "reward": -1,
+        "total": -1,
+        "result": "In flight"
+      },
+      {
+        "tick": 2,
+        "state": [
+          -2,
+          2,
+          1,
+          1
+        ],
+        "action": 1,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -2,
+        "result": "In flight"
+      },
+      {
+        "tick": 3,
+        "state": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          2,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -3,
+        "result": "In flight"
+      },
+      {
+        "tick": 4,
+        "state": [
+          2,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          4,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -4,
+        "result": "In flight"
+      },
+      {
+        "tick": 5,
+        "state": [
+          4,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          6,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -5,
+        "result": "In flight"
+      },
+      {
+        "tick": 6,
+        "state": [
+          6,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          8,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -6,
+        "result": "In flight"
+      },
+      {
+        "tick": 7,
+        "state": [
+          8,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          10,
+          2,
+          2,
+          0
+        ],
+        "reward": -1,
+        "total": -7,
+        "result": "In flight"
+      },
+      {
+        "tick": 8,
+        "state": [
+          10,
+          2,
+          2,
+          0
+        ],
+        "action": 2,
+        "known": null,
+        "wind": 1,
+        "next_state": [
+          12,
+          2,
+          2,
+          0
+        ],
+        "reward": -50,
+        "total": -57,
+        "result": "Out of Bounds"
+      }
+    ]
+  }
+]
